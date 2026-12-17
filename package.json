@@ -1,0 +1,1 @@
+{"name":"bp-matrix-node-static","private":true,"scripts":{"build":"node build.js"}}
